@@ -8,8 +8,8 @@
 
 <br>
 
-[![Site](https://img.shields.io/badge/SITE-c4f82a?style=for-the-badge&labelColor=161617&color=c4f82a&logo=safari&logoColor=c4f82a)](https://www.inf.ufpr.br/mepj24/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-f5f5f7?style=for-the-badge&labelColor=161617&color=38383a&logo=linkedin&logoColor=f5f5f7)](https://www.linkedin.com/in/marcelloedu/)
+[![Site](https://img.shields.io/badge/SITE-c4f82a?style=for-the-badge&labelColor=161617&color=c4f82a&logo=safari&logoColor=c4f82a)](https://github.com/MarcelloEdu/portfolio-de-projetos)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-f5f5f7?style=for-the-badge&labelColor=161617&color=38383a&logo=linkedin&logoColor=f5f5f7)](https://www.linkedin.com/in/marcello-eduardo-5117b7276/)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-f5f5f7?style=for-the-badge&labelColor=161617&color=38383a&logo=instagram&logoColor=f5f5f7)](https://www.instagram.com/cello2nd)
 [![E-mail](https://img.shields.io/badge/E--MAIL-f5f5f7?style=for-the-badge&labelColor=161617&color=38383a&logo=gmail&logoColor=f5f5f7)](mailto:eduardomarcello912@gmail.com)
 
@@ -39,20 +39,20 @@ Meu jeito de trabalhar é começar pela conversa e pelo problema, e só depois e
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,nodejs,nextjs&theme=dark&perline=9">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,nodejs,nextjs&theme=light&perline=9">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cvite%2Cnodejs%2Cnextjs&theme=dark&perline=9">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cvite%2Cnodejs%2Cnextjs&theme=light&perline=9">
   <img alt="Front-end" src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,nodejs,nextjs&theme=dark&perline=9">
 </picture>
 <br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,php,postgres,mysql,prisma&theme=dark&perline=9">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,php,postgres,mysql,prisma&theme=light&perline=9">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cdotnet%2Cpython%2Cphp%2Cpostgres%2Cmysql%2Cprisma&theme=dark&perline=9">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cdotnet%2Cpython%2Cphp%2Cpostgres%2Cmysql%2Cprisma&theme=light&perline=9">
   <img alt="Back-end e linguagens" src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,php,postgres,mysql,prisma&theme=dark&perline=9">
 </picture>
 <br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,postman,linux,npm,powerbi&theme=dark&perline=9">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,postman,linux,npm,powerbi&theme=light&perline=9">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Cvscode%2Cfigma%2Cpostman%2Clinux%2Cnpm%2Cpowerbi&theme=dark&perline=9">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Cvscode%2Cfigma%2Cpostman%2Clinux%2Cnpm%2Cpowerbi&theme=light&perline=9">
   <img alt="Ferramentas" src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,postman,linux,npm,powerbi&theme=dark&perline=9">
 </picture>
 
@@ -70,7 +70,8 @@ Meu jeito de trabalhar é começar pela conversa e pelo problema, e só depois e
   <tr>
     <td width="50%" valign="top">
       <sub><b>IA · JOGOS</b></sub><br>
-      <h3><a href="https://github.com/MarcelloEdu/SnakeAI">SnakeAI</a></h3>      Uma IA que aprende a jogar Snake, com acompanhamento visual do treinamento e gráficos de evolução.
+      <h3>Snake AI</h3>
+      Uma IA que aprende a jogar Snake, com acompanhamento visual do treinamento e gráficos de evolução.
     </td>
     <td width="50%" valign="top">
       <sub><b>JOGOS · C</b></sub><br>
@@ -90,6 +91,12 @@ Meu jeito de trabalhar é começar pela conversa e pelo problema, e só depois e
       API REST em .NET com EF Core e SQL Server.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>FULL-STACK · NEXT.JS</b></sub><br>
+      <h3><a href="https://github.com/MarcelloEdu/Case-Paggo">Case Paggo</a></h3>
+      Aplicação de notas fiscais e cobranças com Next.js e Prisma.
+    </td>
     <td width="50%" valign="top">
       <sub><b>FRONT-END · REACT</b></sub><br>
       <h3><a href="https://github.com/MarcelloEdu/portfolio-de-projetos">Meu site</a></h3>
@@ -109,6 +116,7 @@ Meu jeito de trabalhar é começar pela conversa e pelo problema, e só depois e
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=MarcelloEdu&theme=default&background=FFFFFF&border=E5E5EA&stroke=E5E5EA&ring=1D1D1F&fire=1D1D1F&currStreakNum=1D1D1F&sideNums=1D1D1F&currStreakLabel=1D1D1F&sideLabels=6E6E73&dates=6E6E73&border_radius=20">
   <img alt="Sequência de contribuições" src="https://github-readme-streak-stats.herokuapp.com/?user=MarcelloEdu&theme=dark&border_radius=20">
 </picture>
+
 <br>
 
 <picture>
